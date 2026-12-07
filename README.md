@@ -12,6 +12,10 @@ Backend engineer (.NET · Go). I break big problems into small, verifiable slice
 | claude-coord（整理中） | 一人帶多個 Claude Code session 的協調工具：認領、車道、一筆一檔的帳本 | 多 AI 並行時怎麼不互踩 |
 | brain-search（整理中） | 查詢 → 帶分數的知識切塊，形狀仿 Tavily 的 RAG API | 評估集、檢索指標、洩漏閘門 |
 
+#### 📝 案例研究 / Case studies
+
+- [我怎麼治理多個 AI 一起寫程式](case-studies/ai-governance-multi-agent.md)：治理設計（車道制認領、Maker-Checker 閘門、state 帳本）、三個事故複盤、權衡。
+
 #### 🧭 我在意的事 / How I work
 
 - **小批次、永遠可回退**：一個 PR 一個切片，主幹永遠綠。
